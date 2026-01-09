@@ -81,7 +81,7 @@ class Bullet(GameSprite):
 
 win_width = 700
 win_height = 500
-display.set_caption("Maze game")
+display.set_caption("Game labirint")
 window = display.set_mode((win_width, win_height))
 back = (119, 210, 223)
 
