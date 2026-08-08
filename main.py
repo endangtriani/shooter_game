@@ -1,7 +1,6 @@
 from pygame import *
 
 class GameSprite(sprite.Sprite):
-
     def __init__(self, player_image, player_x, player_y, size_x, size_y):
         sprite.Sprite.__init__(self)
         self.image = transform.scale(image.load(player_image), (size_x, size_y))
@@ -11,8 +10,6 @@ class GameSprite(sprite.Sprite):
 
     def reset(self):
         window.blit(self.image, (self.rect.x, self.rect.y))
-
-
 
 class Player(GameSprite):
     def __init__(self, player_image, player_x, player_y, size_x, size_y, player_x_speed,player_y_speed):
@@ -51,7 +48,6 @@ class Player(GameSprite):
         bullets.add(bullet)
 
 
-
 class Enemy(GameSprite):
     side = "left"
     def __init__(self, player_image, player_x, player_y, size_x, size_y, player_speed):
@@ -77,7 +73,6 @@ class Bullet(GameSprite):
         self.rect.x += self.speed
         if self.rect.x > win_width+10:
             self.kill()
-
 
 win_width = 700
 win_height = 500
